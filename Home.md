@@ -1,1 +1,1 @@
-I'm going to start moving the TTYtter docs over here (we have permission). Each item from the Table of contents will get it's own page.
+I'm going to start moving the TTYtter docs over here (we have permission). Each item from the Table of contents will get it's own page. These documents will likely just be for historical reasons though as a [re-write](https://github.com/oysttyer/oysttyer.github.io) is also being undertaken.
