@@ -191,8 +191,7 @@ forward from session to session, in case you have a habit of posting
 incorrectly targeted death threats and then quitting `oysttyer` (in that
 case, use `/delete` against said bogus tweet).
 
-`/favourite [menu code]` (`/fave`, `/f`), `/unfavourite [menu code]`
-(`/unfave`, `/unf`)
+`/like [menu code]` (`/li`), `/unlike [menu code]`
 
 Favourites or unfavourites a tweet, respectively. See the section on
 [tweet selection](#irt) below.
