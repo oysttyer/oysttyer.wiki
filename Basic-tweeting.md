@@ -1,6 +1,6 @@
-By and large, most people use `oysttyer` as an interactive client. In this mode, it acts much like a command line IRC or micq. Like such clients, **unless you specify otherwise, updates occur automatically and without any intervention from you**, although you can request an update early (see [Built-in commands]()).
+By and large, most people use `oysttyer` as an interactive client. In this mode, it acts much like a command line IRC or micq. Like such clients, **unless you specify otherwise, updates occur automatically and without any intervention from you**, although you can request an update early (see [[Built-in commands|Built-in-commands]]).
 
-**To send a tweet, just type it**. Whatever doesn't appear to be a command (see [Built-in commands]()) will be submitted and appear on the next update. Keep in mind that posting tweets and executing most commands are asynchronous operations, so don't expect instant feedback.
+**To send a tweet, just type it**. Whatever doesn't appear to be a command (see [[Built-in commands|Built-in-commands]]) will be submitted and appear on the next update. Keep in mind that posting tweets and executing most commands are asynchronous operations, so don't expect instant feedback.
 
 **If an update occurs and your tweet is overwritten on screen, don't worry: just hit CTRL-R**, and the line you're currently working on will be redisplayed. (If you have `-readline`, SPACE/BACKSPACE will usually do it; if you are using `-readline` and `Term::ReadLine::TTYtter`, your prompt should repaint itself automatically. See [`oysttyer` and `readline`]().)
 
